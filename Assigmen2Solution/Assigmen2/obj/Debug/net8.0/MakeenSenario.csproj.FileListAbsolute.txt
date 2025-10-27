@@ -1,0 +1,15 @@
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.AssemblyInfoInputs.cache
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.AssemblyInfo.cs
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.csproj.CoreCompileInputs.cache
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.sourcelink.json
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\MakeenSenario.exe
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\MakeenSenario.deps.json
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\MakeenSenario.runtimeconfig.json
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\MakeenSenario.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\MakeenSenario.pdb
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\refint\MakeenSenario.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.pdb
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\MakeenSenario.genruntimeconfig.cache
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\ref\MakeenSenario.dll

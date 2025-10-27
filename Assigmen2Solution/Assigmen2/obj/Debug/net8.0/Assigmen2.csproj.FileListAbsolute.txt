@@ -1,0 +1,15 @@
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\Assigmen2.exe
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\Assigmen2.deps.json
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\Assigmen2.runtimeconfig.json
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\Assigmen2.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\bin\Debug\net8.0\Assigmen2.pdb
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.AssemblyInfoInputs.cache
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.AssemblyInfo.cs
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.csproj.CoreCompileInputs.cache
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\refint\Assigmen2.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.pdb
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.genruntimeconfig.cache
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\ref\Assigmen2.dll
+C:\Users\USER PC\Desktop\Makeen\Assigmen2Solution\Assigmen2\obj\Debug\net8.0\Assigmen2.sourcelink.json
